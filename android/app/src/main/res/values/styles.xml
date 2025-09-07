@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema para la aplicación Pokedex -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <!-- Mostrar un splash screen mientras se carga la aplicación -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>

@@ -1,0 +1,58 @@
+# Configuración de análisis estático para el proyecto Pokedex
+# Este archivo define las reglas de linting y análisis de código
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Reglas de estilo de código
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    prefer_const_declarations: true
+    prefer_final_fields: true
+    prefer_final_locals: true
+    prefer_single_quotes: true
+    sort_constructors_first: false
+    sort_unnamed_constructors_first: false
+    
+    # Reglas de documentación
+    public_member_api_docs: false
+    lines_longer_than_80_chars: false
+    
+    # Reglas de nomenclatura
+    non_constant_identifier_names: true
+    constant_identifier_names: true
+    
+    # Reglas de imports
+    avoid_relative_lib_imports: true
+    prefer_relative_imports: true
+    
+    # Reglas de performance
+    avoid_function_literals_in_foreach_calls: true
+    prefer_for_elements_to_map_fromIterable: true
+    prefer_iterable_whereType: true
+    
+    # Reglas de seguridad
+    avoid_print: true
+    avoid_web_libraries_in_flutter: true
+    
+    # Reglas específicas de Flutter
+    avoid_unnecessary_containers: true
+    sized_box_for_whitespace: true
+    use_key_in_widget_constructors: true
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/generated_plugin_registrant.dart"
+  
+  errors:
+    invalid_annotation_target: ignore
+    missing_required_param: error
+    missing_return: error
+    dead_code: warning
+    
+  strong-mode:
+    implicit-casts: false
+    implicit-dynamic: false
